@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "PUZ-FUEL",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "PUZ-FUEL",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
