@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "PUZ-FUEL",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/PUZ-FUEL/",
   "short_name": "PUZ-FUEL",
-  "start_url": "/",
+  "start_url": "/PUZ-FUEL/",
   "theme_color": "#ffffff",
   "icons": [
     {
